@@ -1,0 +1,10 @@
+{
+  "interstitialEnabled": true,
+  "interstitialEveryGames": 2,
+  "interstitialMinSeconds": 90,
+  "interstitialFreeGames": 3,
+  "noAdsOfferEvery": 5,
+  "bannerEnabled": true,
+  "cityAdsPerDay": 3,
+  "cityAdPercent": 25
+}
